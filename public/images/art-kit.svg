@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#e0f2fe"/>
+  <ellipse cx="200" cy="335" rx="120" ry="16" fill="#bae6fd"/>
+  <!-- Sketchbook -->
+  <rect x="85" y="130" width="160" height="190" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="4"/>
+  <rect x="85" y="130" width="24" height="190" rx="8" fill="#0284c7"/>
+  <circle cx="165" cy="215" r="36" fill="#fde047"/>
+  <path d="M140 250 Q175 210 215 245" fill="none" stroke="#fb7185" stroke-width="8" stroke-linecap="round"/>
+  <!-- Crayons / Markers -->
+  <rect x="255" y="120" width="24" height="150" rx="8" fill="#ef4444" transform="rotate(10 267 195)"/>
+  <polygon points="260,115 274,115 267,95" fill="#ef4444" transform="rotate(10 267 195)"/>
+  <rect x="290" y="135" width="24" height="145" rx="8" fill="#22c55e" transform="rotate(16 302 207)"/>
+  <rect x="322" y="155" width="24" height="135" rx="8" fill="#facc15" transform="rotate(22 334 222)"/>
+</svg>

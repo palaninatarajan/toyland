@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#e0f2fe"/>
+  <ellipse cx="200" cy="330" rx="110" ry="18" fill="#bae6fd"/>
+  <!-- Tail -->
+  <path d="M125 260 Q70 250 75 210 Q95 235 135 235 Z" fill="#22c55e"/>
+  <!-- Body -->
+  <ellipse cx="205" cy="240" rx="85" ry="70" fill="#4ade80"/>
+  <ellipse cx="215" cy="252" rx="52" ry="48" fill="#bbf7d0"/>
+  <!-- Spikes -->
+  <polygon points="155,145 170,120 185,145" fill="#facc15"/>
+  <polygon points="130,175 140,148 158,168" fill="#facc15"/>
+  <polygon points="115,210 120,185 138,200" fill="#facc15"/>
+  <!-- Head -->
+  <circle cx="245" cy="155" r="56" fill="#4ade80"/>
+  <!-- Eye & Smile -->
+  <circle cx="262" cy="142" r="9" fill="#0f172a"/>
+  <circle cx="265" cy="139" r="3" fill="#ffffff"/>
+  <path d="M250 172 Q268 184 282 170" fill="none" stroke="#15803d" stroke-width="5" stroke-linecap="round"/>
+  <!-- Feet -->
+  <ellipse cx="165" cy="308" rx="26" ry="18" fill="#22c55e"/>
+  <ellipse cx="245" cy="308" rx="26" ry="18" fill="#22c55e"/>
+</svg>

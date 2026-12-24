@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#e0f2fe"/>
+  <ellipse cx="200" cy="340" rx="95" ry="15" fill="#bae6fd"/>
+  <!-- Fins -->
+  <polygon points="150,245 105,305 155,290" fill="#ef4444"/>
+  <polygon points="250,245 295,305 245,290" fill="#ef4444"/>
+  <!-- Flame -->
+  <polygon points="175,295 200,340 225,295" fill="#f97316"/>
+  <polygon points="185,295 200,322 215,295" fill="#facc15"/>
+  <!-- Rocket Body -->
+  <path d="M200 65 Q260 130 250 285 L150 285 Q140 130 200 65 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+  <!-- Nose Cone -->
+  <path d="M200 65 Q228 96 238 130 L162 130 Q172 96 200 65 Z" fill="#ef4444"/>
+  <!-- Window -->
+  <circle cx="200" cy="185" r="28" fill="#0284c7"/>
+  <circle cx="200" cy="185" r="20" fill="#7dd3fc"/>
+</svg>
