@@ -14,9 +14,19 @@ connectDatabase();
 
 // 2. Security & Parsing Middleware
 app.use(helmet());
+const allowedOrigins = (process.env.FRONTEND_URL || 'http://localhost:5173')
+  .split(',')
+  .map((o) => o.trim());
+if (!allowedOrigins.includes('https://toyland-nine.vercel.app')) {
+  allowedOrigins.push('https://toyland-nine.vercel.app');
+}
+if (!allowedOrigins.includes('http://localhost:5173')) {
+  allowedOrigins.push('http://localhost:5173');
+}
+
 app.use(
   cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+    origin: allowedOrigins,
     credentials: true,
   })
 );
