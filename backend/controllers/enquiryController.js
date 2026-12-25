@@ -49,7 +49,11 @@ const getMyEnquiries = async (req, res, next) => {
  */
 const getEnquiries = async (req, res, next) => {
   try {
-    const filter = req.user.role === 'staff' ? { assignedStaff: req.user._id } : {};
+    // Staff see enquiries assigned to them OR unassigned enquiries so new enquiries are visible
+    const filter =
+      req.user.role === 'staff'
+        ? { $or: [{ assignedStaff: req.user._id }, { assignedStaff: null }] }
+        : {};
     const enquiries = await Enquiry.find(filter)
       .populate('userId', 'name email')
       .populate('assignedStaff', 'name email')
